@@ -4,7 +4,7 @@
 
 `apt-get install make pkg-config check g++ librsync-dev libz-dev libssl-dev uthash-dev libyajl-dev`
 
-`apt install libncurses5-dev`
+`apt-get install libncurses5-dev`
 
 ***
 
